@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Require Python 3.10 or newer, dropping Python 3.9 support without changing runtime behavior.
+- Test Python 3.10 through 3.14 and the latest stable Python 3 release in CI.
+- Update actions/checkout and actions/setup-python to major version 7, which uses Node.js 24.
+
 ## 0.1.0
 
 Initial public release preparation:

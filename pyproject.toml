@@ -7,7 +7,7 @@ name = "pve-maint"
 version = "0.1.0"
 description = "Explicit, sequential Proxmox VE maintenance tools"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 dependencies = []

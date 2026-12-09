@@ -6,7 +6,7 @@ Use an isolated cluster and recoverable test guests to validate changes before r
 
 ## Local verification
 
-Run the test suite from the checkout:
+Run the test suite from the checkout with Python 3.10 or newer:
 
 ```sh
 python3 -m unittest discover -s tests -v

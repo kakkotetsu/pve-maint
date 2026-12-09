@@ -8,7 +8,7 @@ For changes, describe the concrete behavior and relevant failure conditions.
 Preserve explicit execution, plan revalidation, exclusive private evidence files,
 sequential operations, and the absence of automatic retry/cancel/rollback.
 
-Run from the repository root:
+Use Python 3.10 or newer. Run from the repository root:
 
 ```sh
 python3 -m unittest discover -s tests -q

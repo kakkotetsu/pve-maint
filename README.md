@@ -41,7 +41,7 @@ the outcome, use a new plan and journal for any remaining work.
 
 ## Requirements
 
-- Python 3.9 or newer on the machine running this tool; no runtime Python dependencies.
+- Python 3.10 or newer on the machine running this tool; no runtime Python dependencies.
 - Linux/POSIX execution environment. Process and ownership safeguards use POSIX
   sessions, file permissions, `O_NOFOLLOW`, and `flock`; host probes use Linux paths.
 - OpenSSH client 8.7 or newer for SSH operation, including direct SSH. Nested SSH
