@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pve-maint"
+version = "0.1.0"
+description = "Explicit, sequential Proxmox VE maintenance tools"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.scripts]
+pve-maint = "pve_maint.__main__:main"
+
+[tool.setuptools]
+packages = ["pve_maint"]
+include-package-data = false

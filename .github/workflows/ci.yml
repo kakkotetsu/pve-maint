@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.x"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      # Tests use fixtures, local fake SSH, and ssh -G; no service connections.
+      - name: Unit and process-boundary tests
+        run: python -m unittest discover -s tests -q
+      - name: Compile and check the checkout entry point
+        run: |
+          python -m compileall -q pve_maint tests bin/pve-maint
+          ./bin/pve-maint --help

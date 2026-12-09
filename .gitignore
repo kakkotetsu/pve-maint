@@ -1,0 +1,45 @@
+# Operational data and private evidence
+reports/
+plans/
+*.jsonl
+*.log
+*.stdout.log
+*.stderr.log
+
+# Python caches, environments, tests, and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Editor, agent, and local credential/configuration files
+.vscode/
+.idea/
+.claude/
+.cursor/
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+*.swp
+*.swo
+*~
+.DS_Store
+.aws/
+.codex/
+.agents/
+.ssh/
+.env
+.env.*
+*.pem
+*.key
